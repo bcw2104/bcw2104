@@ -37,8 +37,7 @@
 
 ### 📝 Blog
 
-- [[URL Pattern] /*과 /**의 차이점](https://www.lifencoding.com/web/21)
-- [더 많은 글 보기 →](https://www.lifencoding.com/)
+- https://www.lifencoding.com
 
 ### 📂 Projects
 
